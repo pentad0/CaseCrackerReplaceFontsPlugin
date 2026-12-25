@@ -6,6 +6,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
+using System.Globalization;
 
 namespace CaseCrackerReplaceFontsPlugin;
 
@@ -17,7 +18,10 @@ namespace CaseCrackerReplaceFontsPlugin;
 public class Plugin : BaseUnityPlugin
 {
     private const int FontSize = 35;
+    private const float DefaultMonitorInterval = 0.1f;
     private const string ConfigFileName = "CaseCrackerReplaceFontsPlugin.cfg";
+
+    private float monitorInterval = DefaultMonitorInterval;
 
     private readonly Dictionary<string, Font> replacementFonts =
         new Dictionary<string, Font>(StringComparer.Ordinal);
@@ -54,6 +58,9 @@ public class Plugin : BaseUnityPlugin
                 new[]
                 {
                     "[Font Replacements]",
+                    "",
+                    "# フォント監視間隔（秒）",
+                    "MonitorInterval = 0.1",
                     "",
                     "# 通常のUI文字",
                     "NotoSansHans-Medium = Meiryo",
@@ -104,6 +111,31 @@ public class Plugin : BaseUnityPlugin
                 string.IsNullOrEmpty(targetFont))
                 continue;
 
+            if (sourceFont.Equals(
+                "MonitorInterval",
+                StringComparison.OrdinalIgnoreCase))
+            {
+                if (float.TryParse(
+                    targetFont,
+                    NumberStyles.Float,
+                    CultureInfo.InvariantCulture,
+                    out float interval) &&
+                    interval > 0f &&
+                    !float.IsInfinity(interval) &&
+                    !float.IsNaN(interval))
+                {
+                    monitorInterval = interval;
+                }
+                else
+                {
+                    Logger.LogWarning(
+                        $"Invalid MonitorInterval: {targetFont}. Using default: {DefaultMonitorInterval}"
+                    );
+                }
+
+                continue;
+            }
+
             Font replacementFont;
 
             if (!replacementFonts.TryGetValue(
@@ -128,6 +160,10 @@ public class Plugin : BaseUnityPlugin
 
             fontMappings[sourceFont] = replacementFont;
         }
+
+        Logger.LogInfo(
+            $"Font monitor interval: {monitorInterval} seconds"
+        );
     }
 
     private IEnumerator ReplaceFonts()
@@ -149,7 +185,7 @@ public class Plugin : BaseUnityPlugin
                 }
             }
 
-            yield return new WaitForSeconds(1f);
+            yield return new WaitForSeconds(monitorInterval);
         }
     }
 }

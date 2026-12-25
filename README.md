@@ -51,14 +51,17 @@ BepInEx/config/CaseCrackerReplaceFontsPlugin.cfg
 ```ini
 [Font Replacements]
 
+# フォント監視間隔（秒）
+MonitorInterval = 0.1
+
 # 通常のUI文字
 NotoSansHans-Medium = Meiryo
 
 # 見出しなど
-SourceHanSerifCN-Heavy = Meiryo
+SourceHanSerifCN-Heavy = Meiryo Bold
 
 # ロゴなど
-SourceHanSerifCN-SemiBold = Meiryo
+SourceHanSerifCN-SemiBold = Meiryo Bold
 ```
 
 ### フォントの置換方法
@@ -70,6 +73,9 @@ SourceHanSerifCN-SemiBold = Meiryo
 ```ini
 [Font Replacements]
 
+# フォント監視間隔（秒）
+MonitorInterval = 0.1
+
 NotoSansHans-Medium = Meiryo
 SourceHanSerifCN-Heavy = Meiryo Bold
 SourceHanSerifCN-SemiBold = Meiryo Bold
@@ -77,6 +83,7 @@ SourceHanSerifCN-SemiBold = Meiryo Bold
 
 - 左側：ゲーム内で使用されているフォント名
 - 右側：置換先となるWindows登録済みフォント名
+- `MonitorInterval`：フォントの監視間隔を秒単位で指定します。初期値は `0.1` 秒です。
 - `#` または `;` で始まる行はコメントとして扱われます。
 - 置換設定の数に上限はありません。
 
