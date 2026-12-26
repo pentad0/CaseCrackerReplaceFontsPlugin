@@ -63,13 +63,13 @@ public class Plugin : BaseUnityPlugin
                     "MonitorInterval = 0.1",
                     "",
                     "# 通常のUI文字",
-                    "NotoSansHans-Medium = Meiryo",
+                    "NotoSansHans-Medium = Yu Gothic Bold",
                     "",
                     "# 見出しなど",
-                    "SourceHanSerifCN-Heavy = Meiryo Bold",
+                    "SourceHanSerifCN-Heavy = Yu Gothic Bold",
                     "",
                     "# ロゴなど",
-                    "SourceHanSerifCN-SemiBold = Meiryo Bold"
+                    "SourceHanSerifCN-SemiBold = Yu Gothic Bold"
                 }
             );
         }

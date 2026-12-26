@@ -55,13 +55,13 @@ BepInEx/config/CaseCrackerReplaceFontsPlugin.cfg
 MonitorInterval = 0.1
 
 # 通常のUI文字
-NotoSansHans-Medium = Meiryo
+NotoSansHans-Medium = Yu Gothic Bold
 
 # 見出しなど
-SourceHanSerifCN-Heavy = Meiryo Bold
+SourceHanSerifCN-Heavy = Yu Gothic Bold
 
 # ロゴなど
-SourceHanSerifCN-SemiBold = Meiryo Bold
+SourceHanSerifCN-SemiBold = Yu Gothic Bold
 ```
 
 ### フォントの置換方法
@@ -76,7 +76,7 @@ SourceHanSerifCN-SemiBold = Meiryo Bold
 # フォント監視間隔（秒）
 MonitorInterval = 0.1
 
-NotoSansHans-Medium = Meiryo
+NotoSansHans-Medium = Meiryo Bold
 SourceHanSerifCN-Heavy = Meiryo Bold
 SourceHanSerifCN-SemiBold = Meiryo Bold
 ```
