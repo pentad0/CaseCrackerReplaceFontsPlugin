@@ -69,7 +69,10 @@ public class Plugin : BaseUnityPlugin
                     "SourceHanSerifCN-Heavy = Yu Gothic Bold",
                     "",
                     "# ロゴなど",
-                    "SourceHanSerifCN-SemiBold = Yu Gothic Bold"
+                    "SourceHanSerifCN-SemiBold = Yu Gothic Bold",
+                    "",
+                    "# テキストボックスなど",
+                    "LegacyRuntime = Yu Gothic Bold"
                 }
             );
         }

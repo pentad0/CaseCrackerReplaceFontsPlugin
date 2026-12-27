@@ -62,6 +62,9 @@ SourceHanSerifCN-Heavy = Yu Gothic Bold
 
 # ロゴなど
 SourceHanSerifCN-SemiBold = Yu Gothic Bold
+
+# テキストボックスなど
+LegacyRuntime = Yu Gothic Bold
 ```
 
 ### フォントの置換方法
@@ -79,6 +82,7 @@ MonitorInterval = 0.1
 NotoSansHans-Medium = Meiryo Bold
 SourceHanSerifCN-Heavy = Meiryo Bold
 SourceHanSerifCN-SemiBold = Meiryo Bold
+LegacyRuntime = Meiryo Bold
 ```
 
 - 左側：ゲーム内で使用されているフォント名
