@@ -1,10 +1,10 @@
 # CaseCrackerReplaceFontsPlugin
 
-**CaseCracker** のゲーム内フォントを、Windowsにインストールされているフォントに置き換えるBepInExプラグインです。
+**CaseCracker** シリーズのゲーム内フォントを、Windowsにインストールされているフォントに置き換えるBepInExプラグインです。
 
 ## 概要
 
-[CaseCracker](https://store.steampowered.com/app/1723260/) は日本語に対応していますが、ゲーム内の一部のテキスト表示には中国語フォントが使用されています。
+**CaseCracker** シリーズは日本語に対応していますが、ゲーム内の一部のテキスト表示には中国語フォントが使用されています。
 
 そのため、日本語の漢字が中国語向けの字形で表示されることがあり、日本語として読みづらい場合があります。
 
@@ -18,9 +18,14 @@
 - 設定ファイルから置換元・置換先を変更可能
 - 外部フォントファイルやフォントのインストールは不要
 
-## 必要なもの
+## 使用可能なタイトル
 
 - [CaseCracker](https://store.steampowered.com/app/1723260/)
+- [CaseCracker 2](https://store.steampowered.com/app/2294450/)
+- [CaseCracker 3](https://store.steampowered.com/app/3296830/)
+
+## 必要なもの
+
 - [BepInEx 5](https://github.com/BepInEx/BepInEx)
 
 ## インストール
